@@ -45,6 +45,7 @@ Also a visual artist and musician - I love exploring art and it's forms (nobody 
 ![Mapbox](https://img.shields.io/badge/Mapbox-000000?style=flat&logo=mapbox&logoColor=white)
 
 **Backend & data:**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat&logo=spring&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
@@ -58,15 +59,15 @@ Also a visual artist and musician - I love exploring art and it's forms (nobody 
 ![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=flat&logo=webpack&logoColor=black)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 
-### 💼 Experience
+### 💼 Experience (some of it)
 
-**Full-Stack Developer** — Individual entrepreneur · *Jan 2026 – present*  
+**Full-Stack Developer** — Individual entrepreneur · **  
 Software development services for international clients, including Demoboost, a Poland-based SaaS company. Designing, developing and maintaining full-stack web applications across frontend and backend; working directly with stakeholders on business requirements, product performance and platform growth.
 
 **Lead Software Developer** — PT LLC (Switzerland) 
 Backend for a large-scale telemetry platform for remote vehicle monitoring: interactive multi-layer maps with real-time tracking and custom markers, dashboards for high-volume telemetry data, performance optimization for rendering large datasets.
 
-**Junior Software Developer** — Habidatum Lab (USA) 
+**Junior Software Engineer** — Habidatum Lab (USA) 
 Interactive dashboards and map-based interfaces for portfolio analysis: location risk scoring, best-use recommendations, impact metrics. Rich data visualizations over large datasets with a focus on performance and usability.
 
 ### 🎓 Education
