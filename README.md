@@ -61,7 +61,7 @@ Also a visual artist and musician - I love exploring art and it's forms (nobody 
 
 ### 💼 Experience (some of it)
 
-**Full-Stack Developer** — Individual entrepreneur · **  
+**Full-Stack Developer** — Individual entrepreneur  
 Software development services for international clients, including Demoboost, a Poland-based SaaS company. Designing, developing and maintaining full-stack web applications across frontend and backend; working directly with stakeholders on business requirements, product performance and platform growth.
 
 **Lead Software Developer** — PT LLC (Switzerland) 
