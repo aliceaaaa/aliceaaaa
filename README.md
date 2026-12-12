@@ -1,6 +1,6 @@
 ## Hi there 👋 I'm Alisa Andrianova
 
-**Full-Stack Web Developer** · Java & JavaScript / TypeScript · React
+**Full-Stack Web Developer** · Java & TypeScript
 
 I'm a developer with a strong engineering background..... well who cares now, WE'VE GOT AI duuuuh....
 
