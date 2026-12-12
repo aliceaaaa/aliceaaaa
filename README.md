@@ -4,7 +4,7 @@
 
 I'm a developer with a strong engineering background..... well who cares now, WE'VE GOT AI duuuuh....
 
-I'm fun though. Pleasant to work with. Creative. Can write about myself without using AI.
+I'm fun though. Pleasant to work with. Creative. Can write about myself without using artificial intelligence (without using any natural too, though).
 I can take your product and make it better. Like in the Celine Dion song - all by myself.
 I really love coding though - check out my latest projects, all made by a living human being with a great passion:
 
