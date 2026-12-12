@@ -63,16 +63,11 @@ Also a visual artist and musician - I love exploring art and it's forms (nobody 
 **Full-Stack Developer** — Individual entrepreneur · *Jan 2026 – present*  
 Software development services for international clients, including Demoboost, a Poland-based SaaS company. Designing, developing and maintaining full-stack web applications across frontend and backend; working directly with stakeholders on business requirements, product performance and platform growth.
 
-**Lead Software Developer** — X5 Retail Group N.V. (Netherlands) · *Nov 2020 – Jan 2026*  
-Front-end for a transportation and logistics platform: operational dashboards, complex data tables with filtering, sorting and export, interactive KPI visualizations (delivery times, routes, costs, utilization). Responsive and accessible UI for field operators and office staff. TypeScript, React, modular architecture.
+**Lead Software Developer** — PT LLC (Switzerland) 
+Backend for a large-scale telemetry platform for remote vehicle monitoring: interactive multi-layer maps with real-time tracking and custom markers, dashboards for high-volume telemetry data, performance optimization for rendering large datasets.
 
-**Software Developer** — Remoto LLC (Switzerland) · *May 2018 – Nov 2020*  
-Front-end for a large-scale telemetry platform for remote vehicle monitoring: interactive multi-layer maps with real-time tracking and custom markers, dashboards for high-volume telemetry data, performance optimization for rendering large datasets.
-
-**Junior Software Developer** — Habidatum Lab (USA) · *Aug 2016 – May 2018*  
+**Junior Software Developer** — Habidatum Lab (USA) 
 Interactive dashboards and map-based interfaces for portfolio analysis: location risk scoring, best-use recommendations, impact metrics. Rich data visualizations over large datasets with a focus on performance and usability.
 
 ### 🎓 Education
-
-**Russian Presidential Academy of National Economy**  
-Master of Applied Mathematics and Informatics · 2006 – 2012
+Master of Applied Mathematics and Informatics · 2007 – 2013
